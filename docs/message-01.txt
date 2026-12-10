@@ -1,0 +1,1 @@
+﻿Read-Host "Copy message 1, then press Enter" | Out-Null; New-Item -ItemType Directory docs -Force | Out-Null; Get-Clipboard | Set-Content -Encoding UTF8 docs\message-01.txt; Get-Content docs\message-01.txt -Encoding UTF8 -TotalCount 1

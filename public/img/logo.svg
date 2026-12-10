@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" role="img" aria-label="Impact DZ">
+  <rect width="64" height="64" rx="14" fill="#0B2E36"/>
+  <circle cx="32" cy="45" r="6" fill="#fff"/>
+  <path d="M19 42a13 13 0 0 1 26 0" fill="none" stroke="#7FD6AE" stroke-width="5" stroke-linecap="round"/>
+  <path d="M9 40a23 23 0 0 1 46 0" fill="none" stroke="#1FA574" stroke-width="5" stroke-linecap="round"/>
+  <text x="76" y="41" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="27" font-weight="800" fill="#0B2E36" direction="ltr">Impact <tspan fill="#0F7A55">DZ</tspan></text>
+</svg>
