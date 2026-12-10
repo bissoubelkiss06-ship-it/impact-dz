@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="<%= lang %>" dir="<%= dir %>">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= t('home.title') %></title>
+  <meta name="description" content="<%= t('site.description') %>">
+  <link rel="icon" href="/static/img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <main>
+    <img src="/static/img/logo.svg" alt="Impact DZ" width="220" height="64">
+    <p><%= t('home.building') %></p>
+    <p><a href="?lang=<%= lang === 'ar' ? 'en' : 'ar' %>"><%= t('lang.switch') %></a></p>
+  </main>
+</body>
+</html>

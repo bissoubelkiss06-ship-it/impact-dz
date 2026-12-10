@@ -1,0 +1,10 @@
+{
+  "site.description": "A youth platform for volunteering, training and community response, starting in Sétif.",
+  "home.title": "Impact DZ",
+  "home.building": "We are still building the platform. Sign-up opens soon.",
+  "lang.switch": "العربية",
+  "error.title": "This page could not be shown",
+  "error.404": "There is no page at this address.",
+  "error.403": "You do not have access, or the form expired. Reload the page.",
+  "error.500": "Something broke on the server. Try again shortly."
+}
